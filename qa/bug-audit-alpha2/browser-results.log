@@ -1,0 +1,49 @@
+{
+  "scope": "Isolated temporary browser contexts, synthetic data only; no application source changes",
+  "checks": [
+    {
+      "id": "BUG-05a",
+      "description": "A saved lore revision is not reflected in an already-open B editor",
+      "dbContent": "NEW_LORE_FROM_TAB_A",
+      "editorContent": "ORIGINAL_LORE",
+      "reproduced": true
+    },
+    {
+      "id": "BUG-05b",
+      "description": "Renaming lore in a stale tab overwrites the newer content without a conflict warning",
+      "afterTitleEdit": "ORIGINAL_LORE",
+      "reproduced": true
+    },
+    {
+      "id": "BUG-05c",
+      "description": "Deletion history stores stale editor contents, losing the latest saved revision",
+      "deletionSnapshot": "ORIGINAL_LORE",
+      "latestRetainedInHistory": false,
+      "reproduced": true
+    },
+    {
+      "id": "BUG-06",
+      "description": "An unlocked tab writes a stale encrypted-vault snapshot and drops keys saved in another tab, even with sequential bulk imports",
+      "aMemory": [
+        1,
+        14
+      ],
+      "bMemory": [
+        1,
+        15
+      ],
+      "persisted": [
+        1,
+        15
+      ],
+      "expectedStages": [
+        1,
+        14,
+        15
+      ],
+      "reproduced": true
+    }
+  ],
+  "pageErrors": [],
+  "providerRequests": 0
+}

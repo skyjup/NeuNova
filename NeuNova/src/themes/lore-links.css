@@ -1,0 +1,116 @@
+.lore-linkbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 4px;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.lore-linkbar > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.lore-linkbar > span svg {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+.lore-link-impact {
+  margin: 7px 2px 14px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.lore-link-dialog section {
+  margin-top: 22px;
+}
+.lore-link-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.lore-link-heading > svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.lore-link-heading strong,
+.lore-link-heading p {
+  overflow-wrap: anywhere;
+}
+.lore-link-heading p {
+  margin: 4px 0 0;
+}
+.lore-link-choices {
+  display: grid;
+  gap: 7px;
+  margin-top: 12px;
+  max-height: 260px;
+  overflow-y: auto;
+}
+.lore-link-choice {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+}
+.lore-link-choice span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lore-linked-sessions {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0 14px;
+}
+.lore-linked-sessions > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+.lore-linked-sessions > div > span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lore-conflict {
+  border: 1px solid #c49a5266;
+  border-radius: 10px;
+  padding: 14px;
+  margin: 14px 0;
+  background: #c49a5212;
+}
+.lore-conflict > strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.lore-conflict > p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.lore-conflict .inline-actions {
+  flex-wrap: wrap;
+}
+@media (max-width: 600px) {
+  .lore-linkbar {
+    padding: 8px 10px;
+  }
+  .lore-linkbar > span {
+    font-size: 11px;
+  }
+  .lore-conflict .inline-actions > button {
+    width: 100%;
+    white-space: normal;
+  }
+}

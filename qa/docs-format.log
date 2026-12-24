@@ -1,0 +1,20 @@
+README.md 172ms
+CONTRIBUTING.md 19ms (unchanged)
+CHANGELOG.md 39ms (unchanged)
+THIRD_PARTY_NOTICES.md 22ms (unchanged)
+docs/AI_EXPANSION.md 55ms
+docs/AI_ORCHESTRATION.md 38ms (unchanged)
+docs/ANDROID.md 37ms
+docs/API_CONFIGURATION.md 21ms
+docs/ARCHITECTURE.md 18ms (unchanged)
+docs/DATABASE.md 36ms
+docs/DEVELOPMENT_ROADMAP.md 48ms
+docs/GITHUB.md 8ms (unchanged)
+docs/IMPLEMENTATION_STATUS.md 42ms
+docs/LORE_ENGINE.md 7ms (unchanged)
+docs/MEMORY_ENGINE.md 12ms (unchanged)
+docs/SECURITY.md 12ms (unchanged)
+docs/TESTING.md 20ms
+docs/UI_GUIDELINES.md 17ms (unchanged)
+docs/WINDOWS.md 27ms
+.github/workflows/verify.yml 35ms (unchanged)

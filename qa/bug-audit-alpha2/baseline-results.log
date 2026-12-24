@@ -1,0 +1,22 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/user/NeuNova[39m
+
+ [32m✓[39m tests/integration/orchestration.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 2346[2mms[22m[39m
+   [33m[2m✓[22m[39m rate-limit retry is bounded then recovers with real attempt logs[33m 810[2mms[22m[39m
+   [33m[2m✓[22m[39m retry on rate limits stays on the same stage and never cycles through credentials[33m 950[2mms[22m[39m
+ [32m✓[39m tests/unit/security.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 405[2mms[22m[39m
+ [32m✓[39m tests/unit/stage-import.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 321[2mms[22m[39m
+ [32m✓[39m tests/unit/domain-services.test.ts [2m([22m[2m29 tests[22m[2m)[22m[32m 268[2mms[22m[39m
+ [32m✓[39m tests/integration/ui.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 208[2mms[22m[39m
+ [32m✓[39m tests/unit/foundation.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 96[2mms[22m[39m
+ [32m✓[39m tests/unit/ai.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 31[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m      Tests [22m [1m[32m88 passed[39m[22m[90m (88)[39m
+[2m   Start at [22m 02:04:18
+[2m   Duration [22m 6.05s[2m (tests 69%, import 15%, environment 9%, transform 3%, setup 3%, worker 1%)[22m
+
+[2m    Isolate [22m [33m7 workers spawned[39m[2m · ~167ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~1.00s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+JSON report written to /home/user/qa/bug-audit-alpha2/baseline-results.json

@@ -1,0 +1,18 @@
+
+> neunova@0.1.0-alpha.2 test:e2e
+> playwright test --output=/home/user/qa/bug-audit-alpha2/existing-e2e-artifacts --reporter=line
+
+
+Running 10 tests using 1 worker
+
+[1/10] [chromium] › tests/e2e/application.spec.ts:19:1 › desktop and mobile: real navigation, no horizontal overflow or console errors
+[2/10] [chromium] › tests/e2e/application.spec.ts:47:1 › session draft and independent identity survive reload; lore autosaves and nested Escape closes only top dialog
+[3/10] [chromium] › tests/e2e/application.spec.ts:93:1 › session duplicate, rename, archive, restore and confirmed deletion use isolated records
+[4/10] [chromium] › tests/e2e/application.spec.ts:125:1 › without credentials no request or invented reply; draft remains available
+[5/10] [chromium] › tests/e2e/application.spec.ts:140:1 › six themes persist; validated full backup imports as copies and excludes credentials
+[6/10] [chromium] › tests/e2e/application.spec.ts:172:1 › [TEST FIXTURE ONLY] real streaming pipeline stores usage and session identity
+[7/10] [chromium] › tests/e2e/application.spec.ts:206:1 › [LOCAL TEST DATA] 1000-message transcript virtualizes DOM and preserves latest and oldest rows
+[8/10] [chromium] › tests/e2e/application.spec.ts:243:1 › cross-tab repository invalidation reveals created, renamed and deleted sessions
+[9/10] [chromium] › tests/e2e/application.spec.ts:265:1 › all theme choices and reading font-size setting affect real screens and persist
+[10/10] [chromium] › tests/e2e/application.spec.ts:298:1 › one JSON field saves 39 keys, expands to T14/T15, and encrypted vault restores without exposing keys
+  10 passed (42.8s)

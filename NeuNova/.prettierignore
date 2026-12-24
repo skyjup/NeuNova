@@ -1,0 +1,9 @@
+node_modules
+dist
+android
+public
+package-lock.json
+docs/dependency-audit-initial.json
+playwright-report
+test-results
+.runtime
