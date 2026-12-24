@@ -7,7 +7,7 @@ on:
       - 'v*'
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   apk:
@@ -31,9 +31,7 @@ jobs:
       - run: npm run android:sync
       - run: chmod +x gradlew && ./gradlew --no-daemon :app:assembleDebug
         working-directory: NeuNova/android
-      - run: cp android/app/build/outputs/apk/debug/app-debug.apk NeuNova.apk
-      - name: Terbitkan ke Releases
-        env:
-          GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_type == 'tag' && github.ref_name || format('build-{0}', github.run_number) }}
-        run: gh release create "$TAG" NeuNova.apk --title "NeuNova $TAG" --notes "APK uji coba" --prerelease --target "$GITHUB_SHA"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NeuNova-apk
+          path: NeuNova/android/app/build/outputs/apk/debug/app-debug.apk
